@@ -34,4 +34,4 @@ jobs:
 env:
   AZURE_RG: KDARG1
   AZURE_SUBSCRIPTION: 6ea2d6a3-8ac0-4501-847b-add8b675d25d
-  AZURE-LOCATION: WestEurope
+  AZURE-LOCATION: SwedenCentral
